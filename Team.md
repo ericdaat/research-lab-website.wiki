@@ -1,7 +1,6 @@
 ## Add a new member
 
-New members are stored as markdown files under
-[_pages/team/_posts](_pages/team/_posts).
+New members are stored as markdown files under `_pages/team/_posts`
 
 Each new member `.md` file must look like this:
 
