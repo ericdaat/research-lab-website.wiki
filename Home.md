@@ -1,4 +1,4 @@
-Welcome to the research-lab-website wiki!
+Welcome to the `research-lab-website` wiki.
 
 This website is built with [Jekyll](https://jekyllrb.com/).
 It is derived from the great template provided by the
