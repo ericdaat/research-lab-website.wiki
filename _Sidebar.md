@@ -3,4 +3,4 @@ Website Sections
 * [Team](https://github.com/ericdaat/research-lab-website/wiki/Team)
 * [News](https://github.com/ericdaat/research-lab-website/wiki/News)
 * Research
-* Publications
+* [Publications](https://github.com/ericdaat/research-lab-website/wiki/Publications)
