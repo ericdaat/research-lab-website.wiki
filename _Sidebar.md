@@ -1,5 +1,5 @@
 Website Sections
-* Home
+* Homepage
 * Team
 * News
 * Research
